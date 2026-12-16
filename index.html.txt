@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HAMZAT MUSHARAF GAMING WEBSITE</title>
+
+    <style>
+        body {
+            background-color: #080812;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background-color: #15152b;
+            padding: 25px;
+        }
+
+        h1, h2 {
+            color: #00ffcc;
+        }
+
+        .games {
+            padding: 30px;
+        }
+
+        .game-card {
+            background-color: #191932;
+            width: 250px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #00ffcc;
+        }
+
+        button {
+            background-color: #00ffcc;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎮 HAMZAT MUSHARAF GAMING WEBSITE</h1>
+    <p>Your Home of Exciting Games</p>
+</header>
+
+<section class="games">
+    <h2>POPULAR GAMES</h2>
+
+    <div class="game-card">
+    <img src="gaming-images/fifa.jfif" width="250">
+    <h2>FIFA</h2>
+    <p>Experience exciting football action.</p>
+    <button>EXPLORE FIFA</button>
+</div>
+
+    <div class="game-card">
+        <h2>GTA</h2>
+        <p>Explore an exciting open world.</p>
+        <button>EXPLORE GTA</button>
+    </div>
+
+    <div class="game-card">
+        <h2>MORTAL KOMBAT</h2>
+        <p>Enter the fighting arena.</p>
+        <button>EXPLORE MORTAL KOMBAT</button>
+    </div>
+
+</section>
+
+</body>
+</html>
